@@ -1,0 +1,59 @@
+
+
+.grid {
+	display: grid;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    grid-template-areas: 
+    "un deux trois"
+    "quattre cinq six"
+    "sept huit neuf";
+    
+}
+
+.un {
+    grid-area: un;
+    border: solid 1px black;
+    padding: 50px;
+}
+.deux {
+    grid-area: deux;
+    border: solid 1px black;
+    padding: 50px;
+}
+.trois {
+    grid-area: trois;
+    border: solid 1px black;
+    padding: 50px;
+}
+.quattre {
+    grid-area: quattre;
+    border: solid 1px black;
+    padding: 50px;
+}
+.cinq {
+    grid-area: cinq;
+    border: solid 1px black;
+    padding: 50px;
+}
+.six {
+    grid-area: six;
+    border: solid 1px black;
+    padding: 50px;
+}
+.sept {
+    grid-area: sept;
+    border: solid 1px black;
+    padding: 50px;
+}
+.huit {
+    grid-area: huit;
+    border: solid 1px black;
+    padding: 50px;
+}
+.neuf {
+    grid-area: neuf;
+    border: solid 1px black;
+    padding: 50px;
+}
